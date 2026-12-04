@@ -1,0 +1,12 @@
+I have learned a lot about the fundamentals of object-oriented programming in Python.
+
+I understand classes as blueprints used to create objects, which are individula instances of those classes.
+Each object can have its own data and functionality. Instance variables store information specific to each object, while methods define the actions an object can perform.
+I also learned that encapsulation keeps related data and methods together within a class and helps control how that data is accessed or modified.
+For calling methods, I learned that they are just like functions but are defined inside a class, and allows us to interact with an object's data and functionality.
+Operator Overloading was a newer and more interesting concept for me. I learned that Python has special methods that allow us to define how operators behave with our own classes.
+
+Although I am becoming more comfortable writing classes and creating objects, I struggled with theoretical questions on the last quiz and the specific rules.
+I realized that understanding how to write code is not always the same as being able tot explain the underlying concepts and constraints. 
+
+Overall, I find object-oriented programming interesting and can see how it helps organize larger programs. The hands-on labs have made the concepts easier to understand and have increased my interest in learning more about Python. 
